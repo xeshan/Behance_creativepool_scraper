@@ -1,0 +1,6 @@
+scrapy>=2.7.0
+beautifulsoup4>=4.11.1
+requests>=2.28.0
+python-dotenv>=1.0.0
+pandas>=1.5.3
+tldextract>=3.3.0
